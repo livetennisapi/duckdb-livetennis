@@ -120,13 +120,15 @@ least one HTTP request (one per 200 result rows).
 Higher tiers unlock more of the API (not currently surfaced by this
 extension) and raise the limits:
 
-- **BASIC** — historical results, point-by-point tapes, the 1968–2022
+- **BASIC**: historical results, point-by-point tapes, the 1968 to 2022
   archive, head-to-head. 60 req/min, 1,000/day.
-- **PRO** — match events, market prices, monthly bulk history packages, the
-  rank-ordered rankings listing. 300 req/min, 10,000/day.
-- **ULTRA** — model analysis and the live `win_probability_p1`/`danger`
-  fields on score objects (below ULTRA those columns are simply NULL),
-  in-play statistics, rally/charting data, WebSocket feeds, webhooks.
+- **PRO**: the BASIC data with 10,000 calls a day and 300 a minute.
+- **ULTRA**: match events, market prices, monthly bulk history packages, the
+  rank-ordered rankings listing and player statistics since 30 December 2026.
+  A Pro subscription that was active when the change took effect keeps these
+  while it runs. ULTRA also adds model analysis and the live `win_probability_p1`/`danger` fields on
+  score objects. Below ULTRA those columns are simply NULL. It adds in-play
+  statistics, rally/charting data, WebSocket feeds and webhooks too.
   600 req/min, 500,000/day.
 
 Details: <https://livetennisapi.com/pricing> ·
